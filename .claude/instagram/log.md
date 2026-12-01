@@ -37,3 +37,48 @@ Vi mandiamo un esempio in DM. Prima, però, rompete il sigillo.
 ```
 
 Testo a schermo: 0:00 ROMPETE IL SIGILLO · 0:02.5 BAGLIO BORGESATI · 0:06.5 NESSUN CATALOGO · 0:10.2 L'ACQUERELLO SI MUOVE · 0:14.2 SOFIA & LUCA · 0:17.8 SU WHATSAPP (invito nel telefono) · 0:20.7 COMMENTATE SIGILLO 💌
+
+## 2026-12-01 · Invito per WhatsApp? Eccolo (da swipe file 01/12, idea 1)
+
+- **Formula hook:** domanda breve + "Eccolo" (lettura a mano dello swipe 01/12: 5 volte nel terzo migliore, fino a 86,7x su @sposa.sposissima). Hookscore 36,8, sottostimato sull'italiano.
+- **Prima riga:** "Invito per WhatsApp? Eccolo."
+- **Durata:** ~13,4 s, 7 beat a 165 wpm, loop su "WhatsApp"
+- **Chiusura:** Commentate SIGILLO
+- **Stato:** approvato da Leonardo il 01/12; da usare nel pacchetto della domenica.
+- **Note di produzione:** i primi 2 secondi devono essere immediati (mano, telefono, notifica WhatsApp, sigillo che si apre), senza preamboli: il formato originale funziona perché mostra subito l'oggetto. L'invito si vede dentro lo schermo del telefono. Location: masseria tra gli ulivi. Niente volti.
+
+```
+Invito per WhatsApp? Eccolo.
+Si apre il sigillo.
+La vostra masseria tra gli ulivi, dipinta ad acquerello.
+Le lucine si accendono.
+I vostri nomi.
+E arriva sul telefono di ogni ospite.
+Lo volete per WhatsApp? Commentate SIGILLO.
+```
+
+Scaletta: 0–1,5 s mano con telefono, notifica WhatsApp, hook a schermo · 1,5–3 s tocco, si apre il sigillo · 3–6 s acquerello della masseria a tutto schermo · 6–9 s lucine accese, compaiono i nomi · 9–11 s il telefono passa a un'altra mano · 11–13 s COMMENTATE SIGILLO.
+Testo a schermo: 0:00 INVITO PER WHATSAPP? ECCOLO · 0:03 LA VOSTRA MASSERIA · 0:06 I VOSTRI NOMI · 0:09 SUL TELEFONO DI OGNI OSPITE · 0:11 COMMENTATE SIGILLO 💌
+
+## 2026-12-01 · Un portale ad arco diventa un invito (da swipe file 01/12, idea 2)
+
+- **Formula hook:** "vi raccontiamo" / storia del lavoro (swipe 01/12: 5 volte nel terzo migliore, es. @elendreams_celebrante_nozze 4,9x). Hookscore 39,2, sottostimato sull'italiano.
+- **Prima riga:** "Un portale ad arco. Diventa un invito."
+- **Durata:** ~18,2 s, 8 beat a 165 wpm, loop su "portale"
+- **Chiusura:** Commentate SIGILLO
+- **Stato:** approvato da Leonardo il 01/12; da usare nel pacchetto della domenica.
+- **Attenzione:** il portale ad arco è quello del Baglio Borgesati, che esce col reel del 6/12. Non metterlo nella settimana 7-13/12 se è sempre il Borgesati: o lo si sposta alla settimana dopo, o si usa la masseria tra gli ulivi (cambiando "portale" e "pietra chiara, l'arco, l'ulivo nella corte" con i dettagli della masseria).
+
+```
+Un portale ad arco. Diventa un invito.
+Foglio bianco.
+La matita: pietra chiara, l'arco, l'ulivo nella corte.
+Poi l'acquerello, una velatura alla volta, finché la pietra prende colore.
+Il disegno si muove.
+Compaiono i vostri nomi.
+Mai da un catalogo: dal luogo delle vostre nozze.
+Il vostro portale? Commentate SIGILLO.
+```
+
+Scaletta: 0–2,5 s acquerello finito, poi stacco sul foglio bianco · 2,5–6 s la matita disegna arco e ulivo (accelerato) · 6–10 s velature di colore · 10–13 s il disegno prende vita, compaiono i nomi · 13–16 s lo stesso invito sul telefono · 16–18 s COMMENTATE SIGILLO.
+Testo a schermo: 0:00 UN PORTALE AD ARCO → UN INVITO · 0:03 FOGLIO BIANCO · 0:06 UNA VELATURA ALLA VOLTA · 0:10 PRENDE VITA · 0:13 MAI DA UN CATALOGO · 0:16 COMMENTATE SIGILLO 💌

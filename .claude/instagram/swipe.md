@@ -333,7 +333,9 @@ Il classificatore di `swipe.py` è tarato sull'inglese: 61 hook italiani su 62 e
 
 **In comune ai migliori:** hook di 4-8 parole, primo fotogramma già in movimento (mani al lavoro o luogo riconoscibile), nessun volto che parla nei primi secondi, una sola chiusura spesso spostata in didascalia.
 
-### Le nostre versioni (proposte del 01/12, da approvare)
+### Le nostre versioni (proposte del 01/12)
+
+Approvate da Leonardo il 01/12: **1 e 2** (dettagli e copioni in `log.md`). La 3 resta di riserva.
 
 1. **Invito per WhatsApp? Eccolo**: formula 1. Hook a schermo "Invito per WhatsApp? Eccolo." · circa 13 s.
 2. **Un portale ad arco diventa un invito**: formula 2. Dal foglio bianco all'acquerello che prende vita · circa 18 s.
