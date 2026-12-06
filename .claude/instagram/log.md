@@ -2,6 +2,17 @@
 
 Storico dei copioni approvati da `/ig-reel`, letto da `/ig-audit`.
 
+## 2026-12-06 · Pacchetto settimana 7/12–13/12
+
+- **Reel Instagram (Metricool, 20:30, etichetta IA, audio del video a 0):**
+  - mar 8/12 "Invito per WhatsApp? Eccolo" (idea 1 dello swipe 01/12, approvata): telefono in mano, chat con l'invito, sigillo che si apre nello schermo, masseria tra gli ulivi, nomi Giulia & Marco (05 · 06 · 2027), invito sul telefono, COMMENTATE SIGILLO. 13,4 s, musica Kiss In The Rain. File `video/reel-8dic-whatsapp-eccolo.mp4`. Sul sigillo di promo-sigillo.mp4 si legge ancora il monogramma "CM" (piccolo, dentro lo schermo).
+  - gio 10/12 "POV: il save the date arriva sotto l'albero" (format approvato il 29/11): foto Flow nuova (telefono sul tavolo accanto all'albero, 0 crediti), notifica, poi save the date di Martina & Andrea (18 · 09 · 2027) sul tempio tra i mandorli. 12,6 s, musica Sunset (Sleeping Lion). File `video/reel-10dic-save-the-date-albero.mp4`.
+  - dom 13/12 "Zoom infinito" (pronto dal 29/11): aggiunti gancio grande nel primo fotogramma e COMMENTATE SIGILLO in basso dagli 11 s. 13,6 s, musica Primavera. File `video/reel-13dic-zoom-infinito.mp4`.
+- **Caroselli (Instagram web, 12:30, etichetta IA):** lun 7/12 "Cosa scrivere nell'invito: 6 formule pronte" (da salvare, 8 slide); ven 11/12 "5 palette per un matrimonio in Sicilia" (7 slide).
+- **TikTok (da caricare dall'app, 20:30, avviso alle 20:15):** lun 7/12 tre errori (E), mer 9/12 invito parte 1 (D, terrazza sul mare), ven 11/12 una masseria 4 luci (A), sab 12/12 invito parte 2 (D). Primo fotogramma sempre a colori.
+- **Rimandato:** "Un portale ad arco diventa un invito" (approvato il 1/12) alla settimana 14–20/12.
+- **Stato:** programmato in autonomia (regola del 24/11).
+
 ## 2026-11-29 · Pacchetto settimana 30/11–6/12
 
 - **Reel Instagram:** mar 1/12 villa tra i melograni e gio 3/12 save the date da grattare (già su Metricool dal 22/11); dom 6/12 Borgesati sigillo (sotto). Tutti alle 20:30.
@@ -44,7 +55,7 @@ Testo a schermo: 0:00 ROMPETE IL SIGILLO · 0:02.5 BAGLIO BORGESATI · 0:06.5 NE
 - **Prima riga:** "Invito per WhatsApp? Eccolo."
 - **Durata:** ~13,4 s, 7 beat a 165 wpm, loop su "WhatsApp"
 - **Chiusura:** Commentate SIGILLO
-- **Stato:** approvato da Leonardo il 01/12; da usare nel pacchetto della domenica.
+- **Stato:** approvato da Leonardo il 01/12; montato e programmato il 6/12 per mar 8/12 alle 20:30.
 - **Note di produzione:** i primi 2 secondi devono essere immediati (mano, telefono, notifica WhatsApp, sigillo che si apre), senza preamboli: il formato originale funziona perché mostra subito l'oggetto. L'invito si vede dentro lo schermo del telefono. Location: masseria tra gli ulivi. Niente volti.
 
 ```
@@ -66,7 +77,7 @@ Testo a schermo: 0:00 INVITO PER WHATSAPP? ECCOLO · 0:03 LA VOSTRA MASSERIA · 
 - **Prima riga:** "Un portale ad arco. Diventa un invito."
 - **Durata:** ~18,2 s, 8 beat a 165 wpm, loop su "portale"
 - **Chiusura:** Commentate SIGILLO
-- **Stato:** approvato da Leonardo il 01/12; da usare nel pacchetto della domenica.
+- **Stato:** approvato da Leonardo il 01/12; spostato alla settimana 14–20/12 (pacchetto del 13/12).
 - **Attenzione:** il portale ad arco è quello del Baglio Borgesati, che esce col reel del 6/12. Non metterlo nella settimana 7-13/12 se è sempre il Borgesati: o lo si sposta alla settimana dopo, o si usa la masseria tra gli ulivi (cambiando "portale" e "pietra chiara, l'arco, l'ulivo nella corte" con i dettagli della masseria).
 
 ```
