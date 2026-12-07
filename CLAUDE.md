@@ -30,6 +30,9 @@ Sul Mac di Leonardo fai sempre `git pull` all'inizio: Claude pubblica spesso dir
 - Niente messaggi a persone o location, spese, crediti video di Flow, impegni con partner,
   cancellazioni o consensi senza il sì esplicito di Leonardo.
 - Niente prezzi nei reel. Chiusura dei reel Instagram: "Commentate SIGILLO" (su TikTok no).
+- **File che Leonardo deve caricare o usare dal telefono (video TikTok, storie, stati): mandarli SEMPRE
+  in chat con SendUserFile**, insieme a testo e didascalia. La cartella sul Mac è solo l'archivio:
+  dal telefono non ci arriva.
 - Massimo 5 hashtag. Stili chiari; il prodotto è digitale e si mostra sul telefono.
 - Mai i lavori o le tecniche del matrimonio di Leonardo.
 - Tutte le regole di stile e la tabella degli errori sono nella bibbia del brand (vedi sotto).
