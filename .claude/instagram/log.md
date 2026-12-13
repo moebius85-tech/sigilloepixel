@@ -2,6 +2,16 @@
 
 Storico dei copioni approvati da `/ig-reel`, letto da `/ig-audit`.
 
+## 2026-12-13 · Pacchetto settimana 14/12–20/12
+
+- **Reel Instagram (Metricool, 20:30, etichetta IA, audio del video a 0):**
+  - mar 15/12 "Un portale ad arco. Diventa un invito" (approvato il 1/12): Borgesati finito con gancio grande nel primo fotogramma, poi foglio, matita (ricavata dall'acquerello) e colore con reveal.py, nomi Martina & Andrea (22 · 05 · 2027) nel cielo, invito nel telefono, COMMENTATE SIGILLO. 18,5 s, musica Primavera, tag @baglio_borgesati. Riga "Il disegno si muove" sostituita: senza clip Flow non si anima. File `video/reel-15dic-portale-arco.mp4`.
+  - gio 17/12 "Un invito che si accende? Eccolo" (formula "Eccolo" del reel 8/12, sopra la media): apre sulla tenuta sull'Etna già illuminata, poi etna-anim2 dal tramonto alla sera, invito di Elena & Tommaso (ordine di prova) nel telefono. 15,8 s, musica Kiss In The Rain. File `video/reel-17dic-etna-si-accende.mp4`.
+  - dom 20/12 "3 errori con l'invito su WhatsApp" (formato E, il migliore su TikTok): apre su mani con il telefono e l'invito (foto Flow nuova, terrazza siciliana), errori su Cefalù, terrazza sul mare e masseria, invito Giulia & Marco nel telefono. 17 s, musica Sunset. File `video/reel-20dic-tre-errori-whatsapp.mp4`.
+- **Caroselli (Instagram web, 12:30, etichetta IA verificata prima di "Programma"):** lun 14/12 "Invito su WhatsApp: le 5 regole del galateo" (da salvare, 7 slide); ven 18/12 "Una tenuta sull'Etna diventa un invito" (come nasce un Video-invito, 7 slide, prezzo nell'ultima).
+- **TikTok (da caricare dall'app, 20:30, avviso alle 20:15):** lun 14/12 save the date 2027 (E), mer 16/12 invito parte 3 Valle dei Templi (D), ven 18/12 POV zia (C), dom 20/12 POV nonna (C). Formato A fermato (due uscite sotto la mediana).
+- **Stato:** programmato in autonomia (regola del 24/11).
+
 ## 2026-12-06 · Pacchetto settimana 7/12–13/12
 
 - **Reel Instagram (Metricool, 20:30, etichetta IA, audio del video a 0):**
@@ -77,7 +87,7 @@ Testo a schermo: 0:00 INVITO PER WHATSAPP? ECCOLO · 0:03 LA VOSTRA MASSERIA · 
 - **Prima riga:** "Un portale ad arco. Diventa un invito."
 - **Durata:** ~18,2 s, 8 beat a 165 wpm, loop su "portale"
 - **Chiusura:** Commentate SIGILLO
-- **Stato:** approvato da Leonardo il 01/12; spostato alla settimana 14–20/12 (pacchetto del 13/12).
+- **Stato:** approvato da Leonardo il 01/12; montato e programmato il 13/12 per mar 15/12 alle 20:30 (Metricool).
 - **Attenzione:** il portale ad arco è quello del Baglio Borgesati, che esce col reel del 6/12. Non metterlo nella settimana 7-13/12 se è sempre il Borgesati: o lo si sposta alla settimana dopo, o si usa la masseria tra gli ulivi (cambiando "portale" e "pietra chiara, l'arco, l'ulivo nella corte" con i dettagli della masseria).
 
 ```
