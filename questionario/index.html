@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Il vostro invito · Sigillo&amp;Pixel</title>
+<meta name="description" content="Raccontateci il vostro matrimonio: in 10 minuti prepariamo la prima bozza del vostro invito ad acquerello.">
+<meta property="og:title" content="Raccontateci il vostro matrimonio">
+<meta property="og:description" content="10 minuti di domande e prepariamo la prima bozza del vostro invito ad acquerello.">
+<meta property="og:image" content="https://moebius85-tech.github.io/sigilloepixel/prova-etna/tenuta.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<style>
+:root{--carta:#f6f1e7;--carta-2:#fbf8f2;--inchiostro:#22263f;--seppia:#5e5953;--oro:#a07f45;--linea:#e0d6c3;--sel:#22263f;--display:"Lora",Georgia,serif;--testo:"Jost","Avenir Next",system-ui,sans-serif;--script:"Great Vibes","Lora",cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--carta);color:var(--inchiostro);font:400 17px/1.5 var(--testo);-webkit-font-smoothing:antialiased;min-height:100svh}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 120px}
+header{text-align:center;padding:28px 16px 8px}
+.k{font:500 12px var(--testo);letter-spacing:.26em;text-transform:uppercase;color:var(--oro)}
+h1{font:400 46px/1.1 var(--script);margin:8px 0 6px}
+.sub{color:var(--seppia);font-size:15px}
+.barra{height:4px;background:var(--linea);border-radius:4px;margin:18px 0 6px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--oro);transition:width .4s}
+.passo-n{font-size:13px;color:var(--seppia);text-align:right}
+.passo{display:none;animation:in .35s ease}
+.passo.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+h2{font:400 30px/1.2 var(--display);margin:18px 0 4px}
+h2 i{font-style:italic}
+.intro{color:var(--seppia);margin-bottom:18px;font-size:15px}
+label.c{display:block;font-weight:500;margin:18px 0 6px}
+label.c small{font-weight:400;color:var(--seppia)}
+input[type=text],input[type=date],input[type=time],input[type=tel],input[type=email],input[type=number],input[type=url],textarea{width:100%;font:400 17px var(--testo);color:var(--inchiostro);background:var(--carta-2);border:1px solid var(--linea);border-radius:12px;padding:12px 14px}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--oro);outline-offset:1px}
+.due{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.scelte{display:grid;gap:10px}
+.scelte.g2{grid-template-columns:1fr 1fr}
+.op{position:relative;display:block;background:var(--carta-2);border:1.5px solid var(--linea);border-radius:14px;padding:12px 14px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.op input{position:absolute;opacity:0;pointer-events:none}
+.op b{display:block;font-weight:500}
+.op span{display:block;font-size:14px;color:var(--seppia)}
+.op:has(input:checked){border-color:var(--sel);box-shadow:0 0 0 1px var(--sel)}
+.op:has(input:checked)::after{content:"✓";position:absolute;top:8px;right:12px;color:var(--sel);font-weight:600}
+.op:has(input:focus-visible){outline:2px solid var(--oro);outline-offset:2px}
+.sw{display:flex;gap:4px;margin:8px 0 2px}
+.sw i{flex:1;height:26px;border-radius:6px;border:1px solid rgba(0,0,0,.06)}
+.cera{display:inline-block;width:22px;height:22px;border-radius:50%;vertical-align:-5px;margin-right:8px;box-shadow:inset 0 -3px 6px rgba(0,0,0,.25)}
+.formula{font:italic 15px/1.45 var(--display);color:var(--inchiostro)}
+.nav{position:fixed;left:0;right:0;bottom:0;background:rgba(246,241,231,.96);border-top:1px solid var(--linea);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.nav div{max-width:560px;margin:0 auto;display:flex;gap:10px}
+button{font:500 16px var(--testo);border-radius:30px;padding:14px 18px;cursor:pointer;border:1px solid var(--linea);background:var(--carta-2);color:var(--inchiostro)}
+button.pri{flex:1;background:var(--inchiostro);color:#fbf8f2;border-color:var(--inchiostro)}
+button:disabled{opacity:.45;cursor:default}
+.err{color:#9b2c2c;font-size:14px;margin-top:10px;min-height:20px}
+.riep{background:var(--carta-2);border:1px solid var(--linea);border-radius:16px;padding:16px;font-size:14px;white-space:pre-wrap;max-height:46svh;overflow:auto}
+.nota{font-size:14px;color:var(--seppia);margin-top:14px}
+.wa{display:block;text-align:center;text-decoration:none;background:#1f7a4d;color:#fff;border-radius:30px;padding:15px;font-weight:500;margin-top:16px}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:15px}
+.check input{margin-top:4px;width:18px;height:18px;flex:none}
+a{color:var(--inchiostro)}
+</style>
+</head>
+<body>
+<header>
+  <div class="k">Sigillo&amp;Pixel</div>
+  <h1>Il vostro invito</h1>
+  <p class="sub">Raccontateci il vostro matrimonio: con queste risposte prepariamo la prima bozza dell'acquerello. Circa 10 minuti.</p>
+</header>
+<main class="wrap">
+  <div class="barra"><i id="barra"></i></div>
+  <div class="passo-n" id="passoN"></div>
+  <form id="f" novalidate>
+
+  <!-- 1 -->
+  <section class="passo" data-titolo="Voi">
+    <h2>Chi <i>si sposa</i></h2>
+    <p class="intro">Scrivete i nomi esattamente come volete vederli sull'invito.</p>
+    <div class="due">
+      <div><label class="c" for="n1">Primo nome</label><input type="text" id="n1" name="nome1" required autocomplete="off"></div>
+      <div><label class="c" for="n2">Secondo nome</label><input type="text" id="n2" name="nome2" required autocomplete="off"></div>
+    </div>
+    <label class="c" for="tel">Il vostro WhatsApp <small>(per mandarvi la bozza)</small></label>
+    <input type="tel" id="tel" name="whatsapp" required inputmode="tel" placeholder="+39 …">
+    <label class="c">In che lingua mandate l'invito?</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="lingua" value="italiano" required checked><b>Italiano</b></label>
+      <label class="op"><input type="radio" name="lingua" value="italiano + inglese"><b>Italiano + inglese</b><span>per ospiti stranieri</span></label>
+      <label class="op"><input type="radio" name="lingua" value="inglese"><b>Solo inglese</b></label>
+      <label class="op"><input type="radio" name="lingua" value="altra"><b>Un'altra lingua</b><span>scrivetela alla fine</span></label>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="passo" data-titolo="Il giorno">
+    <h2>Il <i>grande giorno</i></h2>
+    <div class="due">
+      <div><label class="c" for="data">Data</label><input type="date" id="data" name="data" required min="2026-01-01"></div>
+      <div><label class="c" for="ora">Ora della cerimonia</label><input type="time" id="ora" name="ora_cerimonia" required></div>
+    </div>
+    <label class="c">Rito</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="rito" value="religioso" required><b>Religioso</b></label>
+      <label class="op"><input type="radio" name="rito" value="civile"><b>Civile</b></label>
+      <label class="op"><input type="radio" name="rito" value="simbolico"><b>Simbolico</b></label>
+      <label class="op"><input type="radio" name="rito" value="da decidere"><b>Da decidere</b></label>
+    </div>
+    <label class="c" for="lc">Dove si celebra <small>(nome e città)</small></label>
+    <input type="text" id="lc" name="luogo_cerimonia" required placeholder="Es. Chiesa Madre, Taormina">
+    <label class="c" for="lr">Dove si festeggia <small>(se diverso)</small></label>
+    <input type="text" id="lr" name="luogo_ricevimento" placeholder="Es. Villa …, Taormina">
+    <div class="due">
+      <div><label class="c" for="inv">Invitati circa</label><input type="number" id="inv" name="invitati" min="1" inputmode="numeric" required></div>
+      <div><label class="c" for="rsvp">Conferme entro</label><input type="date" id="rsvp" name="conferme_entro"></div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="passo" data-titolo="Il luogo">
+    <h2>Il luogo <i>da dipingere</i></h2>
+    <p class="intro">Dipingiamo il luogo dove vi sposate. Più ci raccontate, più l'acquerello vi somiglia.</p>
+    <label class="c">Cosa dipingiamo?</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="soggetto" value="luogo del ricevimento" required checked><b>Il ricevimento</b></label>
+      <label class="op"><input type="radio" name="soggetto" value="luogo della cerimonia"><b>La cerimonia</b></label>
+      <label class="op"><input type="radio" name="soggetto" value="entrambi"><b>Entrambi</b><span>Coordinato o Su misura</span></label>
+      <label class="op"><input type="radio" name="soggetto" value="un altro luogo del cuore"><b>Un altro luogo</b><span>dove vi siete conosciuti…</span></label>
+    </div>
+    <label class="c" for="link">Sito o Instagram della location</label>
+    <input type="url" id="link" name="link_location" inputmode="url" placeholder="https://…">
+    <label class="c" for="scorcio">Lo scorcio a cui tenete di più</label>
+    <textarea id="scorcio" name="scorcio" required placeholder="Es. la scalinata con le buganville, il pergolato sul mare, il portone ad arco…"></textarea>
+    <label class="c">Momento della giornata</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="luce" value="mattino" required><b>Mattino</b><span>luce fresca e chiara</span></label>
+      <label class="op"><input type="radio" name="luce" value="pieno giorno"><b>Pieno giorno</b><span>colori brillanti</span></label>
+      <label class="op"><input type="radio" name="luce" value="tramonto" checked><b>Tramonto</b><span>oro e rosa</span></label>
+      <label class="op"><input type="radio" name="luce" value="sera con luci"><b>Sera</b><span>lucine e candele</span></label>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="passo" data-titolo="Lo stile">
+    <h2>Il vostro <i>stile</i></h2>
+    <label class="c">Palette</label>
+    <div class="scelte g2" id="palette">
+      <label class="op"><input type="radio" name="palette" value="vendemmia" required><b>Vendemmia</b><div class="sw"><i style="background:#f4efe4"></i><i style="background:#a9b79b"></i><i style="background:#c3a15e"></i><i style="background:#7d2e3a"></i></div></label>
+      <label class="op"><input type="radio" name="palette" value="mediterraneo"><b>Mediterraneo</b><div class="sw"><i style="background:#f7f6f1"></i><i style="background:#2f5d9e"></i><i style="background:#eed35a"></i><i style="background:#7f8f55"></i></div></label>
+      <label class="op"><input type="radio" name="palette" value="agrumi"><b>Agrumi</b><div class="sw"><i style="background:#fbf3e3"></i><i style="background:#e98a3a"></i><i style="background:#f2c94c"></i><i style="background:#5f8a4e"></i></div></label>
+      <label class="op"><input type="radio" name="palette" value="cipria"><b>Cipria</b><div class="sw"><i style="background:#fbf1ec"></i><i style="background:#e7b8b0"></i><i style="background:#c98a8a"></i><i style="background:#d9c3a0"></i></div></label>
+      <label class="op"><input type="radio" name="palette" value="notte e oro"><b>Notte e oro</b><div class="sw"><i style="background:#f6f1e7"></i><i style="background:#22263f"></i><i style="background:#b8975a"></i><i style="background:#8fa39a"></i></div></label>
+      <label class="op"><input type="radio" name="palette" value="scegliete voi"><b>Scegliete voi</b><span>vi proponiamo noi i colori</span></label>
+    </div>
+    <label class="c">Atmosfera</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="atmosfera" value="romantica" required><b>Romantica</b></label>
+      <label class="op"><input type="radio" name="atmosfera" value="rustica"><b>Rustica</b></label>
+      <label class="op"><input type="radio" name="atmosfera" value="elegante"><b>Elegante</b></label>
+      <label class="op"><input type="radio" name="atmosfera" value="minimal"><b>Minimal</b></label>
+      <label class="op"><input type="radio" name="atmosfera" value="mediterranea"><b>Mediterranea</b></label>
+      <label class="op"><input type="radio" name="atmosfera" value="festosa"><b>Festosa</b></label>
+    </div>
+    <label class="c" for="fiori">Fiori, frutti o simboli che amate</label>
+    <input type="text" id="fiori" name="fiori_simboli" placeholder="Es. limoni, ulivo, gelsomino, peonie">
+    <label class="c" for="dett">Un dettaglio solo vostro <small>(facoltativo)</small></label>
+    <input type="text" id="dett" name="dettaglio_personale" placeholder="Es. il nostro cane Brina, una Vespa, la barca di papà">
+    <label class="c">Colore della ceralacca</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="ceralacca" value="blu notte" required checked><b><i class="cera" style="background:#262b4a"></i>Blu notte</b></label>
+      <label class="op"><input type="radio" name="ceralacca" value="bordeaux"><b><i class="cera" style="background:#6e1f2c"></i>Bordeaux</b></label>
+      <label class="op"><input type="radio" name="ceralacca" value="verde salvia"><b><i class="cera" style="background:#8a9b7f"></i>Salvia</b></label>
+      <label class="op"><input type="radio" name="ceralacca" value="oro"><b><i class="cera" style="background:#c2a15a"></i>Oro</b></label>
+      <label class="op"><input type="radio" name="ceralacca" value="bianco perla"><b><i class="cera" style="background:#eee8dc"></i>Perla</b></label>
+      <label class="op"><input type="radio" name="ceralacca" value="rosa cipria"><b><i class="cera" style="background:#d6a3a0"></i>Cipria</b></label>
+    </div>
+    <label class="c" for="ini">Iniziali sul sigillo</label>
+    <input type="text" id="ini" name="iniziali_sigillo" maxlength="5" placeholder="Es. E&amp;T">
+  </section>
+
+  <!-- 5 -->
+  <section class="passo" data-titolo="Le parole">
+    <h2>Le <i>parole</i> dell'invito</h2>
+    <p class="intro">Scegliete la formula: la adattiamo con i vostri nomi e i vostri dati.</p>
+    <div class="scelte" id="formule">
+      <label class="op"><input type="radio" name="formula" value="1 classica" required><span class="formula">«[Nomi] sono lieti di annunciare il loro matrimonio e vi aspettano per festeggiare insieme.»</span></label>
+      <label class="op"><input type="radio" name="formula" value="2 calda"><span class="formula">«Abbiamo deciso di dirci sì, e vogliamo farlo con voi accanto.»</span></label>
+      <label class="op"><input type="radio" name="formula" value="3 luogo"><span class="formula">«Il luogo l'abbiamo scelto. Manca solo la vostra presenza.»</span></label>
+      <label class="op"><input type="radio" name="formula" value="4 genitori"><span class="formula">«[Genitori] annunciano con gioia il matrimonio dei loro figli…»</span></label>
+      <label class="op"><input type="radio" name="formula" value="5 ironica"><span class="formula">«Dopo [anni] anni ci siamo decisi: segnatevi la data, non accettiamo scuse.»</span></label>
+      <label class="op"><input type="radio" name="formula" value="6 essenziale"><span class="formula">«Si sposano. Vi aspettiamo.»</span></label>
+      <label class="op"><input type="radio" name="formula" value="nostra"><b>Abbiamo una frase nostra</b><span>scrivetela qui sotto</span></label>
+    </div>
+    <label class="c" for="frase">Frase vostra, nomi dei genitori o anni insieme <small>(se servono)</small></label>
+    <textarea id="frase" name="frase_o_genitori"></textarea>
+  </section>
+
+  <!-- 6 -->
+  <section class="passo" data-titolo="Il video">
+    <h2>Il <i>video-invito</i></h2>
+    <label class="c">Musica</label>
+    <div class="scelte g2">
+      <label class="op"><input type="radio" name="musica" value="pianoforte romantico" required><b>Pianoforte</b><span>romantico, delicato</span></label>
+      <label class="op"><input type="radio" name="musica" value="archi"><b>Archi</b><span>classico, emozionante</span></label>
+      <label class="op"><input type="radio" name="musica" value="chitarra mediterranea"><b>Chitarra</b><span>mediterraneo, solare</span></label>
+      <label class="op"><input type="radio" name="musica" value="scegliete voi"><b>Scegliete voi</b><span>senza preferenze</span></label>
+    </div>
+    <label class="c">Cosa vi piacerebbe vedere muoversi <small>(anche più di una)</small></label>
+    <div class="scelte g2">
+      <label class="op"><input type="checkbox" name="animazione" value="cielo e nuvole"><b>Cielo e nuvole</b></label>
+      <label class="op"><input type="checkbox" name="animazione" value="fiori e foglie al vento"><b>Fiori al vento</b></label>
+      <label class="op"><input type="checkbox" name="animazione" value="luci che si accendono"><b>Luci che si accendono</b></label>
+      <label class="op"><input type="checkbox" name="animazione" value="dal tramonto alla sera"><b>Dal giorno alla sera</b></label>
+      <label class="op"><input type="checkbox" name="animazione" value="mare e onde"><b>Mare e onde</b></label>
+      <label class="op"><input type="checkbox" name="animazione" value="rondini e lucciole"><b>Rondini, lucciole</b></label>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="passo" data-titolo="Gli ospiti">
+    <h2>La pagina <i>per gli ospiti</i></h2>
+    <p class="intro">Con il link dell'invito gli ospiti confermano la presenza. Cosa chiediamo loro?</p>
+    <div class="scelte g2">
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="numero di persone" checked><b>Quante persone</b></label>
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="bambini"><b>Bambini</b></label>
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="intolleranze" checked><b>Intolleranze</b></label>
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="navetta"><b>Navetta</b></label>
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="alloggio"><b>Alloggio</b></label>
+      <label class="op"><input type="checkbox" name="rsvp_chiedi" value="canzone preferita"><b>Una canzone</b></label>
+    </div>
+    <label class="c">Informazioni utili da mostrare</label>
+    <div class="scelte g2">
+      <label class="op"><input type="checkbox" name="info" value="parcheggio"><b>Parcheggio</b></label>
+      <label class="op"><input type="checkbox" name="info" value="hotel vicini"><b>Hotel vicini</b></label>
+      <label class="op"><input type="checkbox" name="info" value="lista nozze"><b>Lista nozze</b></label>
+      <label class="op"><input type="checkbox" name="info" value="dress code"><b>Dress code</b></label>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section class="passo" data-titolo="Ultime cose">
+    <h2>Ultime <i>cose</i></h2>
+    <label class="c">Cosa vi interessa</label>
+    <div class="scelte">
+      <label class="op"><input type="radio" name="pacchetto" value="Save the date animato" required><b>Save the date animato</b><span>per annunciare la data</span></label>
+      <label class="op"><input type="radio" name="pacchetto" value="Video-invito Sigillo" checked><b>Video-invito Sigillo</b><span>acquerello animato, sigillo e conferme degli ospiti</span></label>
+      <label class="op"><input type="radio" name="pacchetto" value="Coordinato"><b>Coordinato</b><span>anche menu, tableau e segnaposto</span></label>
+      <label class="op"><input type="radio" name="pacchetto" value="non lo sappiamo ancora"><b>Non lo sappiamo ancora</b><span>consigliateci voi</span></label>
+    </div>
+    <label class="c" for="quando">Quando vorreste mandarlo</label>
+    <input type="text" id="quando" name="quando_inviarlo" placeholder="Es. a febbraio, appena possibile">
+    <label class="c" for="altro">Qualcosa che non vi abbiamo chiesto</label>
+    <textarea id="altro" name="note"></textarea>
+    <label class="check"><input type="checkbox" name="consenso_privacy" value="sì" required><span>Accetto che Sigillo&amp;Pixel usi queste informazioni solo per preparare la proposta e l'invito, e le riceva tramite WhatsApp.</span></label>
+    <label class="check"><input type="checkbox" name="consenso_portfolio" value="sì"><span>Dopo il matrimonio potete mostrare il nostro invito sui vostri canali (facoltativo: potete toglierlo quando volete).</span></label>
+  </section>
+
+  <!-- fine -->
+  <section class="passo" data-titolo="Invio" id="fine">
+    <h2>Grazie, <i>ci siamo quasi</i></h2>
+    <p class="intro">Toccate il tasto verde: si apre WhatsApp con le vostre risposte già scritte. Vi basta premere Invia.</p>
+    <div class="riep" id="riep"></div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener">Invia su WhatsApp</a>
+    <button type="button" id="modifica" style="margin-top:12px;width:100%">Modifica le risposte</button>
+    <p class="nota">Nella stessa chat mandateci anche <b>3–6 foto della location</b>, meglio se fatte da voi. Entro 48 ore vi rispondiamo con la prima bozza del vostro acquerello.</p>
+  </section>
+  </form>
+  <p class="err" id="err" role="alert"></p>
+</main>
+<nav class="nav"><div><button type="button" id="indietro">Indietro</button><button type="button" class="pri" id="avanti">Avanti</button></div></nav>
+<script>
+(function(){
+  const WA='393534262510';
+  const f=document.getElementById('f');
+  const passi=[...document.querySelectorAll('.passo')];
+  let i=0;
+  const KEY='sp-questionario-v1';
+  try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s){ for(const [k,v] of Object.entries(s)){ const els=f.querySelectorAll('[name="'+CSS.escape(k)+'"]'); els.forEach(el=>{ if(el.type==='radio'||el.type==='checkbox') el.checked=[].concat(v).includes(el.value); else el.value=v; }); } } }catch(e){}
+  function dati(){const o={}; for(const el of f.elements){ if(!el.name) continue;
+      if(el.type==='checkbox'){ if(!o[el.name]) o[el.name]=[]; if(el.checked) o[el.name].push(el.value); }
+      else if(el.type==='radio'){ if(el.checked) o[el.name]=el.value; else if(!(el.name in o)) o[el.name]=''; }
+      else o[el.name]=el.value.trim(); }
+    return o;}
+  function salva(){try{localStorage.setItem(KEY,JSON.stringify(dati()))}catch(e){}}
+  f.addEventListener('input',salva); f.addEventListener('change',salva);
+  function valido(sez){ for(const el of sez.querySelectorAll('[required]')){
+      if(el.type==='radio'){ if(!sez.querySelector('[name="'+el.name+'"]:checked')) return el; }
+      else if(el.type==='checkbox'){ if(!el.checked) return el; }
+      else if(!el.value.trim()) return el; }
+    return null; }
+  function etichetta(el){ if(el.type==='checkbox') return 'il consenso per usare le vostre risposte'; const l=el.id&&document.querySelector('label[for="'+el.id+'"]'); if(l) return l.childNodes[0].textContent.trim();
+    const c=el.closest('.passo').querySelectorAll('label.c'); for(const x of c){ if(x.compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING) var last=x; } return last?last.childNodes[0].textContent.trim():'questa domanda'; }
+  function fmtData(v){ if(!v) return ''; const [y,m,d]=v.split('-'); return d+'/'+m+'/'+y; }
+  function testo(){ const o=dati(); const L=(k)=>Array.isArray(o[k])?o[k].join(', '):(o[k]||'—');
+    const righe=['Ciao Sigillo&Pixel! Ecco il nostro questionario 💌','',
+      '— SP-QUESTIONARIO v1 —',
+      'nomi: '+o.nome1+' & '+o.nome2,'whatsapp: '+L('whatsapp'),'lingua: '+L('lingua'),
+      'data: '+fmtData(o.data),'ora_cerimonia: '+L('ora_cerimonia'),'rito: '+L('rito'),
+      'luogo_cerimonia: '+L('luogo_cerimonia'),'luogo_ricevimento: '+L('luogo_ricevimento'),
+      'invitati: '+L('invitati'),'conferme_entro: '+(fmtData(o.conferme_entro)||'—'),
+      'soggetto: '+L('soggetto'),'link_location: '+L('link_location'),'scorcio: '+L('scorcio'),'luce: '+L('luce'),
+      'palette: '+L('palette'),'atmosfera: '+L('atmosfera'),'fiori_simboli: '+L('fiori_simboli'),
+      'dettaglio_personale: '+L('dettaglio_personale'),'ceralacca: '+L('ceralacca'),'iniziali_sigillo: '+L('iniziali_sigillo'),
+      'formula: '+L('formula'),'frase_o_genitori: '+L('frase_o_genitori'),
+      'musica: '+L('musica'),'animazione: '+L('animazione'),
+      'rsvp_chiedi: '+L('rsvp_chiedi'),'info: '+L('info'),
+      'pacchetto: '+L('pacchetto'),'quando_inviarlo: '+L('quando_inviarlo'),'note: '+L('note'),
+      'consenso_privacy: '+L('consenso_privacy'),'consenso_portfolio: '+(o.consenso_portfolio&&o.consenso_portfolio.length?'sì':'no'),
+      '— fine —','','Vi mandiamo qui sotto le foto della location.'];
+    return righe.join('\n'); }
+  function mostra(){ passi.forEach((p,k)=>p.classList.toggle('on',k===i));
+    const tot=passi.length-1;
+    document.getElementById('barra').style.width=(Math.min(i,tot)/tot*100)+'%';
+    document.getElementById('passoN').textContent=i<tot?('Passo '+(i+1)+' di '+tot+' · '+passi[i].dataset.titolo):'Pronto per l\'invio';
+    document.getElementById('indietro').disabled=i===0;
+    const av=document.getElementById('avanti'); document.querySelector('.nav').style.display=i===tot?'none':''; av.textContent=i===tot-1?'Vedi il riepilogo':'Avanti';
+    if(i===tot){ const t=testo(); document.getElementById('riep').textContent=t; document.getElementById('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t); }
+    document.getElementById('err').textContent=''; window.scrollTo({top:0,behavior:'smooth'}); }
+  document.getElementById('avanti').onclick=()=>{ const m=valido(passi[i]); if(m){ document.getElementById('err').textContent='Manca: '+etichetta(m); (m.type==='radio'?m.closest('.op'):m).scrollIntoView({block:'center',behavior:'smooth'}); if(m.focus) m.focus({preventScroll:true}); return; } i++; mostra(); };
+  document.getElementById('modifica').onclick=()=>{ i=0; mostra(); };
+  document.getElementById('indietro').onclick=()=>{ if(i>0){ i--; mostra(); } };
+  mostra();
+})();
+</script>
+</body>
+</html>
