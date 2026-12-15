@@ -103,3 +103,48 @@ Il vostro portale? Commentate SIGILLO.
 
 Scaletta: 0–2,5 s acquerello finito, poi stacco sul foglio bianco · 2,5–6 s la matita disegna arco e ulivo (accelerato) · 6–10 s velature di colore · 10–13 s il disegno prende vita, compaiono i nomi · 13–16 s lo stesso invito sul telefono · 16–18 s COMMENTATE SIGILLO.
 Testo a schermo: 0:00 UN PORTALE AD ARCO → UN INVITO · 0:03 FOGLIO BIANCO · 0:06 UNA VELATURA ALLA VOLTA · 0:10 PRENDE VITA · 0:13 MAI DA UN CATALOGO · 0:16 COMMENTATE SIGILLO 💌
+
+## 2026-12-15 · Una sera a Noto (da swipe file 15/12, idea 1)
+
+- **Formula hook:** un luogo, una sera, luci che si accendono, con chi guarda dentro la scena (lettura a mano dello swipe 15/12: 5 volte nel terzo migliore, fino a 82,8x su @siciliaintasca). Hookscore basso, sottostimato sull'italiano.
+- **Prima riga:** "È una sera di maggio a Noto."
+- **Durata:** ~16 s, 7 beat a 165 wpm, loop su "sera"
+- **Chiusura:** Commentate SIGILLO
+- **Stato:** approvato da Leonardo il 15/12
+- **Note di produzione:** primo fotogramma già al tramonto, con la scalinata barocca illuminata (nessun preambolo). Le lanterne si accendono una alla volta: è la nostra animazione. Non nella stessa settimana del reel Etna del 17/12 (anche lì si accendono le luci). Invito dentro lo schermo del telefono. Niente volti.
+
+```
+È una sera di maggio a Noto.
+Siete sulla scalinata, la pietra è ancora calda.
+Le lanterne si accendono, una alla volta.
+Il barocco diventa acquerello.
+Nel cielo compaiono i vostri nomi.
+E l'invito arriva sul telefono dei vostri ospiti.
+Volete la vostra sera? Commentate SIGILLO.
+```
+
+Scaletta: 0–2 s scalinata barocca ad acquerello al tramonto · 2–7 s le lanterne si accendono · 7–9 s il disegno prende vita · 9–11 s nomi nel cielo · 11–14 s invito nel telefono di un ospite · 14–16 s COMMENTATE SIGILLO.
+Testo a schermo: 0:00 È UNA SERA DI MAGGIO A NOTO · 0:02 SIETE SULLA SCALINATA · 0:05 LE LANTERNE SI ACCENDONO · 0:09 I VOSTRI NOMI · 0:11 SUL TELEFONO DEI VOSTRI OSPITI · 0:14 COMMENTATE SIGILLO 💌
+
+## 2026-12-15 · Di che colore sarà il vostro tramonto? (da swipe file 15/12, idea 2)
+
+- **Formula hook:** mani che dipingono ad acquerello, senza volto (swipe 15/12: 6 volte nel terzo migliore, es. @ciuri_studio 20,6x, @natywatercolor 19,0x). Domanda sul colore come "Di che colore sarà il fiore?" (@natywatercolor 2,4x). Hookscore 30, sottostimato sull'italiano.
+- **Prima riga:** "Di che colore sarà il vostro tramonto?"
+- **Durata:** ~19 s, 8 beat a 165 wpm, loop su "colore"
+- **Chiusura:** Commentate SIGILLO
+- **Stato:** approvato da Leonardo il 15/12
+- **Note di produzione:** servono mani vere con il pennello: o riprese di Leonardo, o una clip Flow (crediti da approvare da Leonardo). Almeno una settimana di distanza dal reel del portale del 15/12, che parte anche lui dal foglio bianco. Location: tonnara di Scopello. Ogni colore è un cambio d'inquadratura. Niente volti.
+
+```
+Di che colore sarà il vostro tramonto?
+Foglio bianco. La tonnara di Scopello, a matita.
+Prima l'arancio, poi il rosa.
+Poi il viola, e il mare prende la luce.
+Il tramonto si muove.
+Arrivano i vostri nomi.
+Lo stesso tramonto, sul telefono dei vostri ospiti.
+Di che colore lo volete? Commentate SIGILLO.
+```
+
+Scaletta: 0–2,5 s foglio bianco, mano col pennello, domanda · 2,5–5,5 s la tonnara a matita · 5,5–10,5 s arancio, rosa, viola, il mare prende luce · 10,5–13,5 s il tramonto si muove, arrivano i nomi · 13,5–16,5 s lo stesso tramonto sul telefono · 16,5–19 s COMMENTATE SIGILLO.
+Testo a schermo: 0:00 DI CHE COLORE SARÀ IL VOSTRO TRAMONTO? · 0:03 LA TONNARA DI SCOPELLO · 0:06 ARANCIO, ROSA, VIOLA · 0:11 I VOSTRI NOMI · 0:14 SUL TELEFONO DEI VOSTRI OSPITI · 0:17 COMMENTATE SIGILLO 💌

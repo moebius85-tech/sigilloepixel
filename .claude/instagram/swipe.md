@@ -617,8 +617,8 @@ Il classificatore di `swipe.py` è tarato sull'inglese: 116 hook su 118 escono "
 
 ### Le nostre versioni (proposte del 15/12)
 
-In attesa dell'ok di Leonardo.
+Approvate da Leonardo il 15/12: **1 e 2** (dettagli e copioni in `log.md`). La 3 resta di riserva.
 
-1. **Una sera a Noto**: formula 1. Hook a schermo "È UNA SERA DI MAGGIO A NOTO" · circa 16 s · loop su "sera".
-2. **Di che colore sarà il vostro tramonto?**: formula 2. Mani e colori sulla tonnara di Scopello · circa 19 s · loop su "colore".
+1. **Una sera a Noto** (approvata): formula 1. Hook a schermo "È UNA SERA DI MAGGIO A NOTO" · circa 16 s · loop su "sera".
+2. **Di che colore sarà il vostro tramonto?** (approvata): formula 2. Mani e colori sulla tonnara di Scopello · circa 19 s · loop su "colore".
 3. **I vostri ospiti sanno dove vi sposate?**: formula 3. Domanda sopra l'acquerello di una villa liberty che prende vita · circa 21 s · loop su "dove vi sposate".
