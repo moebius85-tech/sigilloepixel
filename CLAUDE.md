@@ -29,6 +29,9 @@ Sul Mac di Leonardo fai sempre `git pull` all'inizio: Claude pubblica spesso dir
   prepara, non interagisce: Instagram penalizza le interazioni automatiche.
 - Niente messaggi a persone o location, spese, crediti video di Flow, impegni con partner,
   cancellazioni o consensi senza il sì esplicito di Leonardo.
+- Eccezione (15/12/2026): per i reel approvati da Leonardo (idee dello swipe e pacchetto della domenica)
+  i crediti video di Flow sono autorizzati, dopo aver controllato i crediti disponibili in Flow e
+  usandone solo quanti ne bastano. Se non bastano, chiedere prima. Annotare nel log i crediti usati.
 - Niente prezzi nei reel. Chiusura dei reel Instagram: "Commentate SIGILLO" (su TikTok no).
 - **File che Leonardo deve caricare o usare dal telefono (video TikTok, storie, stati): mandarli SEMPRE
   in chat con SendUserFile**, insieme a testo e didascalia. La cartella sul Mac è solo l'archivio:
