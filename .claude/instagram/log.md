@@ -133,7 +133,7 @@ Testo a schermo: 0:00 È UNA SERA DI MAGGIO A NOTO · 0:02 SIETE SULLA SCALINATA
 - **Durata:** ~19 s, 8 beat a 165 wpm, loop su "colore"
 - **Chiusura:** Commentate SIGILLO
 - **Stato:** approvato da Leonardo il 15/12
-- **Note di produzione:** servono mani vere con il pennello: o riprese di Leonardo, o una clip Flow (crediti da approvare da Leonardo). Almeno una settimana di distanza dal reel del portale del 15/12, che parte anche lui dal foglio bianco. Location: tonnara di Scopello. Ogni colore è un cambio d'inquadratura. Niente volti.
+- **Note di produzione:** servono mani vere con il pennello: clip Flow autorizzata da Leonardo il 15/12 (crediti video Flow approvati per questo reel). Almeno una settimana di distanza dal reel del portale del 15/12, che parte anche lui dal foglio bianco. Location: tonnara di Scopello. Ogni colore è un cambio d'inquadratura. Niente volti.
 
 ```
 Di che colore sarà il vostro tramonto?
