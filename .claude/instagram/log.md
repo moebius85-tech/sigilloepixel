@@ -148,3 +148,12 @@ Di che colore lo volete? Commentate SIGILLO.
 
 Scaletta: 0–2,5 s foglio bianco, mano col pennello, domanda · 2,5–5,5 s la tonnara a matita · 5,5–10,5 s arancio, rosa, viola, il mare prende luce · 10,5–13,5 s il tramonto si muove, arrivano i nomi · 13,5–16,5 s lo stesso tramonto sul telefono · 16,5–19 s COMMENTATE SIGILLO.
 Testo a schermo: 0:00 DI CHE COLORE SARÀ IL VOSTRO TRAMONTO? · 0:03 LA TONNARA DI SCOPELLO · 0:06 ARANCIO, ROSA, VIOLA · 0:11 I VOSTRI NOMI · 0:14 SUL TELEFONO DEI VOSTRI OSPITI · 0:17 COMMENTATE SIGILLO 💌
+
+## 2026-12-20 · TikTok "La vostra location esce dal telefono" (pennello, 3 location)
+
+- **Canale:** solo TikTok, caricato da Leonardo dall'app · **uscita: lunedì 21/12 alle 20:30** (promemoria in chat alle 20:15 già impostato: il pacchetto della domenica NON deve mettere un altro TikTok lunedì 21/12)
+- **Formato:** line art che si compone sullo schermo → pennello vero (Veo, Frames inizio/fine, 30 crediti approvati da Leonardo) con getti d'acquerello → fioritura che porta all'acquerello esatto. Etna, cortile del baglio, teatro sul mare. 18,4 s, 9:16, senza testo impresso.
+- **Primo secondo:** disegno a china già a metà sullo schermo, in movimento.
+- **Chiusura:** domanda nei commenti ("E la vostra?"), niente "Commentate SIGILLO".
+- **File:** Desktop/Sigillo&Pixel/TikTok da caricare/21-27 dicembre/1-lun21-pennello-location.mp4 (+ .txt). Sorgenti in Immagini Flow/Carosello esce dal telefono.
+- **Stato:** pronto, 20/12
