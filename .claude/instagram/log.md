@@ -2,6 +2,17 @@
 
 Storico dei copioni approvati da `/ig-reel`, letto da `/ig-audit`.
 
+## 2026-12-20 · Pacchetto settimana 21/12–27/12
+
+- **Reel Instagram (Metricool, 20:30, etichetta IA, audio del video a 0):**
+  - mar 22/12 "È una sera di maggio a Noto" (approvato il 15/12): acquerello Flow nuovo della scalinata, gancio grande nel primo fotogramma, lanterne che si accendono una alla volta (luci aggiunte in montaggio), la sera scende in 4 s, nomi Giulia & Marco (15 · 05 · 2027) nel cielo, invito nel telefono, COMMENTATE SIGILLO. 16 s, musica Primavera. File `video/reel-22dic-sera-a-noto.mp4`.
+  - gio 24/12 "Da una foto della vostra location… a questo" (idea 3 della strategia, prodotto in uso): foto Flow di un cortile di baglio che diventa acquerello a pennellate dal secondo 0,3, nomi Martina & Andrea (12 · 06 · 2027), invito sul telefono con "Ci sarò". 14 s, musica Kiss In The Rain. Didascalia: "cortile di esempio". File `video/reel-24dic-da-una-foto.mp4`.
+  - dom 27/12 "8 luoghi di Sicilia dove dire sì" (idea 7, carrellata veloce): Scopello, Noto, Erice, Cefalù, Agrigento, Etna, una masseria, un baglio, un taglio al secondo, poi invito Sofia & Luca sul telefono. 12,6 s, musica Sunset. File `video/reel-27dic-sicilia-8-acquerelli.mp4`.
+- **Caroselli (Instagram web, 12:30, etichetta IA e programmazione verificate prima di "Programma"):** lun 21/12 "Vi sposate nel 2027? Cosa prenotare entro marzo" (da salvare, 7 slide); ven 25/12 "Il vostro luogo, dipinto. Cosa c'è dentro un Video-invito" (6 slide, prezzo nell'ultima).
+- **TikTok (da caricare dall'app, 20:30, avviso in chat alle 20:15):** lun 21/12 pennello 3 location (già pronto), mer 23/12 "3 cose che gli ospiti guardano per prime" (E), sab 26/12 "Creo il vostro invito: Erice, parte 1" (D), dom 27/12 "POV: vi siete fidanzati a Natale" (C). Primo fotogramma sempre a colori e in movimento.
+- **Rimandato:** "Di che colore sarà il vostro tramonto?" (approvato il 15/12). Immagini pronte in Flow (tonnara di Scopello a matita e a colori sul tavolo da disegno, progetto "dic 20 - 19:48"), prompt Veo pronto; l'avvio della clip (10 crediti) è stato fermato dai controlli della sessione automatica. Crediti Flow usati: 0 (disponibili 1.050).
+- **Stato:** programmato in autonomia (regola del 24/11).
+
 ## 2026-12-13 · Pacchetto settimana 14/12–20/12
 
 - **Reel Instagram (Metricool, 20:30, etichetta IA, audio del video a 0):**
@@ -110,7 +121,7 @@ Testo a schermo: 0:00 UN PORTALE AD ARCO → UN INVITO · 0:03 FOGLIO BIANCO · 
 - **Prima riga:** "È una sera di maggio a Noto."
 - **Durata:** ~16 s, 7 beat a 165 wpm, loop su "sera"
 - **Chiusura:** Commentate SIGILLO
-- **Stato:** approvato da Leonardo il 15/12
+- **Stato:** approvato da Leonardo il 15/12; montato e programmato il 20/12 per mar 22/12 alle 20:30 (Metricool).
 - **Note di produzione:** primo fotogramma già al tramonto, con la scalinata barocca illuminata (nessun preambolo). Le lanterne si accendono una alla volta: è la nostra animazione. Non nella stessa settimana del reel Etna del 17/12 (anche lì si accendono le luci). Invito dentro lo schermo del telefono. Niente volti.
 
 ```
