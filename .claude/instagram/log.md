@@ -10,7 +10,7 @@ Storico dei copioni approvati da `/ig-reel`, letto da `/ig-audit`.
   - dom 27/12 "8 luoghi di Sicilia dove dire sì" (idea 7, carrellata veloce): Scopello, Noto, Erice, Cefalù, Agrigento, Etna, una masseria, un baglio, un taglio al secondo, poi invito Sofia & Luca sul telefono. 12,6 s, musica Sunset. File `video/reel-27dic-sicilia-8-acquerelli.mp4`.
 - **Caroselli (Instagram web, 12:30, etichetta IA e programmazione verificate prima di "Programma"):** lun 21/12 "Vi sposate nel 2027? Cosa prenotare entro marzo" (da salvare, 7 slide); ven 25/12 "Il vostro luogo, dipinto. Cosa c'è dentro un Video-invito" (6 slide, prezzo nell'ultima).
 - **TikTok (da caricare dall'app, 20:30, avviso in chat alle 20:15):** lun 21/12 pennello 3 location (già pronto), mer 23/12 "3 cose che gli ospiti guardano per prime" (E), sab 26/12 "Creo il vostro invito: Erice, parte 1" (D), dom 27/12 "POV: vi siete fidanzati a Natale" (C). Primo fotogramma sempre a colori e in movimento.
-- **Rimandato:** "Di che colore sarà il vostro tramonto?" (approvato il 15/12). Immagini pronte in Flow (tonnara di Scopello a matita e a colori sul tavolo da disegno, progetto "dic 20 - 19:48"), prompt Veo pronto; l'avvio della clip (10 crediti) è stato fermato dai controlli della sessione automatica. Crediti Flow usati: 0 (disponibili 1.050).
+- **Spostato al 29/12:** "Di che colore sarà il vostro tramonto?" (approvato il 15/12). L'avvio della clip era stato fermato dai controlli della sessione automatica; Leonardo ha dato l'ok in chat il 20/12 e la clip è stata generata. Programmato mar 29/12 alle 20:30 (Metricool): il pacchetto del 27/12 non deve mettere un altro reel martedì 29/12. **Crediti Flow usati: 10** (1 clip Veo 3.1 Lite, tonnara di Scopello da matita a colori con mano che dipinge; disponibili prima 1.050).
 - **Stato:** programmato in autonomia (regola del 24/11).
 
 ## 2026-12-13 · Pacchetto settimana 14/12–20/12
@@ -143,7 +143,7 @@ Testo a schermo: 0:00 È UNA SERA DI MAGGIO A NOTO · 0:02 SIETE SULLA SCALINATA
 - **Prima riga:** "Di che colore sarà il vostro tramonto?"
 - **Durata:** ~19 s, 8 beat a 165 wpm, loop su "colore"
 - **Chiusura:** Commentate SIGILLO
-- **Stato:** approvato da Leonardo il 15/12
+- **Stato:** approvato da Leonardo il 15/12; montato il 20/12 (clip Veo, 10 crediti) e programmato per mar 29/12 alle 20:30 (Metricool). Apre sul tramonto finito con il gancio (non sul foglio bianco), poi lo schizzo a matita, la mano che dipinge, nomi Sofia & Luca (25 · 09 · 2027), invito nel telefono, COMMENTATE SIGILLO. 18 s. File `video/reel-29dic-tramonto-scopello.mp4`.
 - **Note di produzione:** servono mani vere con il pennello: clip Flow autorizzata da Leonardo il 15/12 (crediti video Flow approvati per questo reel). Almeno una settimana di distanza dal reel del portale del 15/12, che parte anche lui dal foglio bianco. Location: tonnara di Scopello. Ogni colore è un cambio d'inquadratura. Niente volti.
 
 ```
