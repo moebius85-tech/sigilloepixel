@@ -156,4 +156,5 @@ Testo a schermo: 0:00 DI CHE COLORE SARÀ IL VOSTRO TRAMONTO? · 0:03 LA TONNARA
 - **Primo secondo:** disegno a china già a metà sullo schermo, in movimento.
 - **Chiusura:** domanda nei commenti ("E la vostra?"), niente "Commentate SIGILLO".
 - **File:** Desktop/Sigillo&Pixel/TikTok da caricare/21-27 dicembre/1-lun21-pennello-location.mp4 (+ .txt). Sorgenti in Immagini Flow/Carosello esce dal telefono.
-- **Stato:** pronto, 20/12
+- **Crediti Flow usati:** 30 (Veo 3.1 Lite: Etna 17/12, baglio e teatro 20/12; un primo tentativo Etna fallito e rimborsato)
+- **Stato:** pronto e approvato da Leonardo il 20/12
