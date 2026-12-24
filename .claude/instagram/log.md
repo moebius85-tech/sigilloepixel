@@ -169,3 +169,15 @@ Testo a schermo: 0:00 DI CHE COLORE SARÀ IL VOSTRO TRAMONTO? · 0:03 LA TONNARA
 - **File:** Desktop/Sigillo&Pixel/TikTok da caricare/21-27 dicembre/1-lun21-pennello-location.mp4 (+ .txt). Sorgenti in Immagini Flow/Carosello esce dal telefono.
 - **Crediti Flow usati:** 30 (Veo 3.1 Lite: Etna 17/12, baglio e teatro 20/12; un primo tentativo Etna fallito e rimborsato)
 - **Stato:** pronto e approvato da Leonardo il 20/12
+
+## 2026-12-24 · Serie "Le feste nella vostra location" (Natale–Capodanno)
+
+Idea di Leonardo del 24/12 (spunto: post Threads "la città vista dalla slitta di Babbo Natale"), adattata al nostro stile chiaro: la location sul telefono che cambia con le feste. Dicembre è il mese con più proposte di matrimonio (sondaggio Matrimonio.com): pubblico di neo-fidanzati.
+
+1. **24/12 · La vostra location, la notte di Natale** — casale sull'Etna dal pomeriggio alla Vigilia: neve, finestre accese, lucine, abete; il cielo invade lo schermo. Veo Frames (inizio acquerello, fine versione natalizia Nano Banana), velocizzato + finale al rallentatore. IG reel 24/12 18:30 (Metricool, audio Kiss In The Rain) · TikTok 24/12 18:00 (Leonardo, app).
+2. **26/12 · Vi siete fidanzati a Natale?** — l'anello brilla, un nastro d'acquerello dorato entra nello schermo, la china disegna il cortile del baglio e il colore lo riempie. Solo IG 26/12 18:30 (su TikTok il 27/12 c'è già il POV fidanzati del pacchetto).
+3. **31/12 · Il vostro 2027 inizia così** — teatro sul mare: scende la notte, candele sui gradini, i fuochi d'artificio ad acquerello escono dal telefono. IG 31/12 17:30 · TikTok 31/12 17:30 (promemoria 17:15 già impostato: il pacchetto della domenica NON deve mettere un altro TikTok il 31/12).
+
+- **Spostato:** il reel "Da una foto della vostra location…" dal 24/12 al 2/1/2027 20:30 (Metricool), per dare la Vigilia al reel di Natale.
+- **Crediti Flow usati:** 30 (Veo 3.1 Lite, 3 clip da 10), approvati da Leonardo il 24/12.
+- **Stato:** pronti e programmati il 24/12.
