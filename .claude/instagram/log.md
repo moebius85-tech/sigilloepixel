@@ -181,3 +181,9 @@ Idea di Leonardo del 24/12 (spunto: post Threads "la città vista dalla slitta d
 - **Spostato:** il reel "Da una foto della vostra location…" dal 24/12 al 2/1/2027 20:30 (Metricool), per dare la Vigilia al reel di Natale.
 - **Crediti Flow usati:** 30 (Veo 3.1 Lite, 3 clip da 10), approvati da Leonardo il 24/12.
 - **Stato:** pronti e programmati il 24/12.
+
+## 27/12/2026 — Demo sul telefono (formato nuovo, prova TikTok)
+- Ispirazione: reel @thedigitalyes DhagUvnxaw8 (161K views, 1.222 condivisioni): telefono in mano che scorre l'invito digitale.
+- Fatto senza riprese: foto IA "mano con telefono a schermo verde" (Flow, 0 crediti) + registrazione della pagina prova-etna, composita con movimento a mano. 15 s, 0 crediti video.
+- TikTok 28/12 20:30 (promemoria a Leonardo). Chiusura TT: "Scriveteci: vi mandiamo la demo". Versione IG pronta (chiusura "Commentate SIGILLO"), va su Instagram solo se il test TikTok funziona.
+- Prossimo passo approvato in linea di massima: demo-spettacolo tutta ad acquerello (portale che si apre, medaglioni, mappa illustrata) per il colpo d'effetto.
