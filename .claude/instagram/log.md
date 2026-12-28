@@ -195,3 +195,11 @@ Idea di Leonardo del 24/12 (spunto: post Threads "la città vista dalla slitta d
 - **Immagini nuove (Flow, Nano Banana 3, 0 crediti):** giardino di limoni, terrazza sul mare, masseria tra gli ulivi, mano con telefono a schermo verde su un balcone (Immagini Flow/Settimana 28 dic-3 gen/flow). Flow ora è su flow.google.com.
 - **Crediti video Flow usati:** 0.
 - **Numeri:** Instagram reel dicembre: mediana ~60 persone raggiunte, migliori "3 errori" (171), Borgesati (162), zoom (146), fidanzati a Natale (122); ~77% scorre via nei primi 3 s; caroselli 8–27 persone e 0 salvataggi (l'unico sopra è stato quello con tag Borgesati, 709). TikTok 7 giorni: 1.100 visualizzazioni (+304%), Per te 95,3%, 4 video oltre 200 visualizzazioni ma tutti si fermano a 0:01 (tempo medio 1,5–2,1 s).
+
+## 28/12/2026 · Diagnosi e nuove aperture
+- Analisi: @aikathekedaar DgCEtbStnIR (10,1 Mln views, 155K commenti, 417K condivisioni): creator IA, regala prompt+PDF in cambio del commento "WEDDING"; demo con dito che tocca (nappa "Pull to reveal", conto alla rovescia).
+- Nostri reel IG (nov-dic): 23-557 views, 66-80% scorre via nei primi 3 s, tempo medio ~4 s, condivisioni quasi sempre 0. TikTok: Per te 95% ma visione media 1,5-2 s. Il problema è l'apertura.
+- Nuova regola: primo secondo = risultato finito + frase forte al centro, poi riavvolgimento veloce e il processo. Chiusura: guida gratuita in cambio del commento.
+- Rifatti (stesso contenuto, solo apertura nuova, 0 crediti): 29/12 tramonto v2 ("Il vostro invito può essere così"), 31/12 capodanno v3 ("Il primo messaggio del 2027 ai vostri ospiti", anche file TikTok), 2/1 da una foto v2 ("Mandateci una foto. Vi torna così"). Didascalie con la guida.
+- Guida PDF gratuita "L'invito su WhatsApp: tempi, testi e galateo" (6 pagine): sito /guida-invito-whatsapp.pdf, Mac Sigillo&Pixel/Guida. La manda Leonardo a mano a chi commenta SIGILLO.
+- Avatar di Leonardo (scheda in Mac Sigillo&Pixel/Avatar): prove Flow 0 crediti "Leonardo dipinge la tenuta sull'Etna".
