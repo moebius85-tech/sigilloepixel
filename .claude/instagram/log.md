@@ -203,3 +203,5 @@ Idea di Leonardo del 24/12 (spunto: post Threads "la città vista dalla slitta d
 - Rifatti (stesso contenuto, solo apertura nuova, 0 crediti): 29/12 tramonto v2 ("Il vostro invito può essere così"), 31/12 capodanno v3 ("Il primo messaggio del 2027 ai vostri ospiti", anche file TikTok), 2/1 da una foto v2 ("Mandateci una foto. Vi torna così"). Didascalie con la guida.
 - Guida PDF gratuita "L'invito su WhatsApp: tempi, testi e galateo" (6 pagine): sito /guida-invito-whatsapp.pdf, Mac Sigillo&Pixel/Guida. La manda Leonardo a mano a chi commenta SIGILLO.
 - Avatar di Leonardo (scheda in Mac Sigillo&Pixel/Avatar): prove Flow 0 crediti "Leonardo dipinge la tenuta sull'Etna".
+- 28/12 (correzione di Leonardo): il riavvolgimento veloce sembrava uno stacco brutto. Sostituito con una dissolvenza ad acquerello di 1,2 s (il colore si scioglie e rivela l'inizio: schizzo, foto, bottiglia). Su Metricool: tramonto v3, capodanno v4, da una foto v3; file TikTok 31/12 rifatto.
+- Avatar: la versione rurale stonava e il volto era poco somigliante. Nuove prove in uno studio moderno (bianco, finestra, scrivania, monitor), con il primo piano della scheda come riferimento principale.
