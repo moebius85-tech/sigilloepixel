@@ -1,0 +1,14 @@
+# Tiene sveglio l'archivio gratuito dell'app tavoli (Supabase sospende i progetti inattivi)
+name: Tavoli attivo
+on:
+  schedule: [{ cron: "23 5 */2 * *" }]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  segno-di-vita:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS --retry 5 --retry-delay 20 --retry-all-errors -X POST \
+            -H "Content-Type: application/json" -H "apikey: sb_publishable_iInC0-X_V3_UUHGW-iSXLQ_W_QNlzls" \
+            -d '{}' https://hymyedkeknrxxnpghbbh.supabase.co/rest/v1/rpc/tavoli_attivo
