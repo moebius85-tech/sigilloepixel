@@ -20,7 +20,8 @@
   const snap = c => { const L = [...docs].filter(([p]) => p.startsWith(c + "/")).map(([p, d]) => ({ id: p.slice(c.length + 1), exists: true, data: () => structuredClone(d) })); return { docs: L, size: L.length, empty: !L.length, metadata: { fromCache: false, hasPendingWrites: false } }; };
   const fire = cols => subs.forEach(s => cols.has(s.c) && s.next(snap(s.c)));
   async function pull() {
-    const r = await rpc("tavoli_leggi", { da: rev }), cols = new Set(), start = rev === 0 && !docs.size;
+    const da = rev, r = await rpc("tavoli_leggi", { da }), cols = new Set(), start = da === 0;
+    if (rev !== da) return cols; // un'altra lettura è già arrivata: si riparte da lì
     for (const x of r.righe) { x.d == null ? docs.delete(x.p) : docs.set(x.p, x.d); cols.add(x.p.split("/")[0]); if (!start && x.c && x.c !== me) other.set(x.c, (other.get(x.c) || 0) + 1); }
     rev = Math.max(rev, r.rev); return cols;
   }
