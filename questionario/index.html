@@ -131,8 +131,11 @@ a{color:var(--inchiostro)}
     </div>
     <label class="c" for="link">Sito o Instagram della location</label>
     <input type="url" id="link" name="link_location" inputmode="url" placeholder="https://…">
-    <label class="c" for="scorcio">Lo scorcio a cui tenete di più</label>
-    <textarea id="scorcio" name="scorcio" required placeholder="Es. la scalinata con le buganville, il pergolato sul mare, il portone ad arco…"></textarea>
+    <label class="c" for="scorcio">L'angolo preciso da dipingere</label>
+    <p class="intro" style="margin:-4px 0 8px">Più è preciso, più l'acquerello vi somiglia. Descriveteci il punto esatto e cosa si vede: alla fine vi chiederemo una foto proprio di quell'angolo.</p>
+    <textarea id="scorcio" name="scorcio" required placeholder="Es. l'arco in pietra con le statue che si specchia nel laghetto, la scalinata con le buganville vista dal basso, il portone ad arco…"></textarea>
+    <label class="c" for="punto_cuore">C'è un punto a cui siete legati? <span style="font-weight:400">(facoltativo)</span></label>
+    <textarea id="punto_cuore" name="punto_cuore" placeholder="Es. dove ci siamo fermati al sopralluogo, dove faremo le foto, dove ci sarà il rito…"></textarea>
     <label class="c">Momento della giornata</label>
     <div class="scelte g2">
       <label class="op"><input type="radio" name="luce" value="mattino" required><b>Mattino</b><span>luce fresca e chiara</span></label>
@@ -264,7 +267,7 @@ a{color:var(--inchiostro)}
     <div class="riep" id="riep"></div>
     <a class="wa" id="wa" href="#" target="_blank" rel="noopener">Invia su WhatsApp</a>
     <button type="button" id="modifica" style="margin-top:12px;width:100%">Modifica le risposte</button>
-    <p class="nota">Nella stessa chat mandateci anche <b>3–6 foto della location</b>, meglio se fatte da voi. Entro 48 ore vi rispondiamo con la prima bozza del vostro acquerello.</p>
+    <p class="nota">Nella stessa chat mandateci anche <b>una foto dell'angolo preciso</b> da dipingere (anche presa dal sito o dall'Instagram della location) e, se le avete, 2–3 foto del resto della location. Entro 48 ore vi rispondiamo con la prima bozza del vostro acquerello.</p>
   </section>
   </form>
   <p class="err" id="err" role="alert"></p>
@@ -300,7 +303,7 @@ a{color:var(--inchiostro)}
       'data: '+fmtData(o.data),'ora_cerimonia: '+L('ora_cerimonia'),'rito: '+L('rito'),
       'luogo_cerimonia: '+L('luogo_cerimonia'),'luogo_ricevimento: '+L('luogo_ricevimento'),
       'invitati: '+L('invitati'),'conferme_entro: '+(fmtData(o.conferme_entro)||'—'),
-      'soggetto: '+L('soggetto'),'link_location: '+L('link_location'),'scorcio: '+L('scorcio'),'luce: '+L('luce'),
+      'soggetto: '+L('soggetto'),'link_location: '+L('link_location'),'scorcio: '+L('scorcio'),'punto_cuore: '+L('punto_cuore'),'luce: '+L('luce'),
       'palette: '+L('palette'),'atmosfera: '+L('atmosfera'),'fiori_simboli: '+L('fiori_simboli'),
       'dettaglio_personale: '+L('dettaglio_personale'),'ceralacca: '+L('ceralacca'),'iniziali_sigillo: '+L('iniziali_sigillo'),
       'formula: '+L('formula'),'frase_o_genitori: '+L('frase_o_genitori'),
@@ -308,7 +311,7 @@ a{color:var(--inchiostro)}
       'rsvp_chiedi: '+L('rsvp_chiedi'),'info: '+L('info'),
       'pacchetto: '+L('pacchetto'),'quando_inviarlo: '+L('quando_inviarlo'),'note: '+L('note'),
       'consenso_privacy: '+L('consenso_privacy'),'consenso_portfolio: '+(o.consenso_portfolio&&o.consenso_portfolio.length?'sì':'no'),
-      '— fine —','','Vi mandiamo qui sotto le foto della location.'];
+      '— fine —','','Vi mandiamo qui sotto la foto dell\'angolo da dipingere.'];
     return righe.join('\n'); }
   function mostra(){ passi.forEach((p,k)=>p.classList.toggle('on',k===i));
     const tot=passi.length-1;
